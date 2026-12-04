@@ -40,7 +40,7 @@ jobs:
         run: quarto render
 
       - name: Ejercicios de webR
-        run: python herramientas/pruebas/ejercicios.py . 60 00-r-in-this-book.qmd 02-retrieval.qmd 03-ethics-plagiarism.qmd 04-references.qmd 05-ai-foundations.qmd
+        run: python herramientas/pruebas/ejercicios.py . 60 index.qmd
 
       - name: Preguntas de autoevaluación
         run: python herramientas/pruebas/autoevaluacion.py _book index.html 00-r-in-this-book.html 01-sources.html 02-retrieval.html 03-ethics-plagiarism.html 04-references.html 05-ai-foundations.html 06-ai-ethics.html 90-citations.html 93-checklists.html 94-verification.html 91-teaching-guide.html 92-glossary.html

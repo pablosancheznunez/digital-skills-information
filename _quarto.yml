@@ -13,6 +13,9 @@ project:
     - sw.js
 
 book:
+  repo-url: https://github.com/pablosancheznunez/digital-skills-information
+  repo-branch: main
+  repo-actions: [edit, issue, source]
   title: "Digital Skills for Information Use"
   subtitle: "An interactive guide · Bachelor's degree (Transversal Training)"
   author:
@@ -62,6 +65,7 @@ crossref:
   chapters: false
 
 filters:
+  - ficha.lua
   - webex
   - interactivos
   - glosario.lua
@@ -89,6 +93,7 @@ format:
     include-in-header:
       - laboratorio.html
     include-after-body:
+      - interfaz.html
       - accesibilidad.html
       - progreso.html
 

@@ -74,3 +74,7 @@ The `.github/workflows/comprobar.yml` workflow renders the book and checks all t
 The data in the exercises are **invented for teaching purposes**; there are no data on real people.
 
 This book is the English edition of [*Competencias digitales para el uso de la información*](https://pablosancheznunez.com/competencias-informacion/).
+
+## Editing and extending the book
+
+Every page has an **Edit this page** link (right-hand column) that opens the chapter on GitHub, where you can change it and save it. The website updates itself in about 30 minutes. The guide [How to edit and extend the book](https://github.com/pablosancheznunez/digital-skills-information/blob/main/HOW-TO-EDIT.md) explains where everything is and how to create new activities by copying and adapting examples.
